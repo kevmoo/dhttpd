@@ -4,7 +4,7 @@ executables:
   dhttpd
 package:dhttpd/dhttpd.dart:
   Dhttpd (class extends Object, final):
-    start (static method: Future<Dhttpd> Function({Object address, Map<String, String>? headers, bool listFiles, String? path, int port, bool quiet, String? sslCert, String? sslKey, String? sslPassword}))
+    start (static method: Future<Dhttpd> Function({Object address = 'localhost', Map<String, String>? headers, bool listFiles = false, String? path, int port = 8080, bool quiet = false, String? sslCert, String? sslKey, String? sslPassword}))
     host (getter: String)
     isSSL (getter: bool)
     path (getter: String)
